@@ -1,0 +1,46 @@
+LA GRAN ALAMEDA - SITIO WEB
+
+VER LA WEB
+Abre index.html con doble clic. Para publicarla, sube toda esta carpeta a tu hosting.
+
+CAMBIAR DATOS
+- WhatsApp, teléfono, redes sociales y mensajes: js/config.js
+- Opciones de la consulta previa a WhatsApp (tipos de evento, ocasiones, temas): js/config.js
+- Platos, descripciones, precios y fotos de la carta: js/carta.js
+  (para mostrar un precio, escribe por ejemplo  precio: "S/ 00.00")
+- Dirección y mapa: sección "UBICACIÓN" de index.html
+
+AL PUBLICAR
+Si cambias de dominio, actualiza en index.html la dirección de img/compartir.jpg
+(aparece en "og:image" y en el bloque de datos para Google).
+
+FOTOS PROPIAS
+img/salon-*, img/detalle-* y el video son del salón. Se ajustó el color y se retiraron
+de la imagen los carteles y la pantalla de eventos de terceros.
+
+FOTOS REFERENCIALES (licencia Unsplash, uso comercial permitido)
+Reemplázalas por fotos reales usando el mismo nombre de archivo.
+- brasas: https://unsplash.com/photos/9XyMKpIFE-s
+- portada, pollo: https://unsplash.com/photos/hsoJOlqsBeU
+- cordero: https://unsplash.com/photos/wqsUZB9D0Lk
+- cordero2: https://unsplash.com/photos/CD85IchdZvE
+- criolla: https://unsplash.com/photos/Fvi7QlPG8Dc
+- plato: https://unsplash.com/photos/xxIcEAhItJ0
+- lomo: https://unsplash.com/photos/ESbZzibh8y0
+- ppollo: https://unsplash.com/photos/LCRkJtZsBWA
+- pchancho: https://unsplash.com/photos/QtLYiB6P-KM
+- pres: https://unsplash.com/photos/RO6Ke69Szhg
+- brochetas: https://unsplash.com/photos/UC0HZdUitWY
+- brochetas2: https://unsplash.com/photos/jkP5KFVbpGg
+- salchipapa: https://unsplash.com/photos/91FIyMH-pkU
+- portada-chispas, fuego: https://unsplash.com/photos/ueWydDz00_4
+- boda: https://unsplash.com/photos/9TJfi2BSVc0
+- boda2: https://unsplash.com/photos/w9hsioE2Zc4
+- bodamesa: https://unsplash.com/photos/Ci-EukfW8io
+- cumple: https://unsplash.com/photos/qSPxjNn7Uy8
+- aniv: https://unsplash.com/photos/G4tIbJ7wi0Q
+- aniv2: https://unsplash.com/photos/PyL-lApI1F8
+- brindis: https://unsplash.com/photos/7BpuzmcxlHU
+- privada: https://unsplash.com/photos/fb0_wj2MZk4
+- servicio: https://unsplash.com/photos/6--NJ8urodw
+- pollo2: https://unsplash.com/photos/e_A-SFvqV08

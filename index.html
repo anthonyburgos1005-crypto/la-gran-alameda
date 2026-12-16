@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="es-PE">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>La Gran Alameda | Restaurante y salón de eventos en Moquegua</title>
+  <meta name="description" content="Restaurante en Moquegua con pollo a la brasa, parrillas y cocina tradicional, y salón de eventos para bodas, cumpleaños y celebraciones. Calle Lambayeque 420, frente al Parque La Alameda.">
+  <meta name="theme-color" content="#12110f">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_PE">
+  <meta property="og:title" content="La Gran Alameda | Restaurante y salón de eventos en Moquegua">
+  <meta property="og:description" content="El arte de disfrutar. El placer de celebrar.">
+  <!-- Si cambias de dominio, actualiza esta dirección -->
+  <meta property="og:image" content="https://anthonyburgos1005-crypto.github.io/la-gran-alameda/img/compartir.jpg">
+  <link rel="icon" type="image/png" href="img/icono.png">
+  <link rel="apple-touch-icon" href="img/icono.png">
+  <link rel="preload" href="fonts/cormorant-garamond-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" as="image" href="img/portada-2200.webp" imagesrcset="img/portada-900.webp 900w, img/portada-2200.webp 2200w" imagesizes="(min-aspect-ratio: 1/1) 95vw, 100vw" fetchpriority="high">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/secciones.css">
+  <link rel="stylesheet" href="css/consulta.css">
+  <script>document.documentElement.classList.add("js")</script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": ["Restaurant", "EventVenue"],
+    "name": "La Gran Alameda",
+    "description": "Restaurante y salón de eventos en Moquegua: pollo a la brasa, parrillas, cocina tradicional y celebraciones.",
+    "image": "https://anthonyburgos1005-crypto.github.io/la-gran-alameda/img/compartir.jpg",
+    "url": "https://anthonyburgos1005-crypto.github.io/la-gran-alameda/",
+    "telephone": "+51 920 804 087",
+    "servesCuisine": ["Peruana", "Parrillas", "Pollo a la brasa"],
+    "acceptsReservations": true,
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Calle Lambayeque 420",
+      "addressLocality": "Moquegua",
+      "addressRegion": "Moquegua",
+      "addressCountry": "PE"
+    },
+    "hasMap": "https://www.google.com/maps/search/?api=1&query=Calle+Lambayeque+420+Moquegua+Peru"
+  }
+  </script>
+</head>
+<body>
+  <a class="saltar" href="#contenido">Ir al contenido</a>
+
+  <!-- NAVEGACIÓN -->
+  <header class="barra" data-barra>
+    <a class="marca" href="#inicio" aria-label="La Gran Alameda, ir al inicio">
+      <img src="img/emblema.webp" alt="" width="160" height="125">
+      <span>La Gran Alameda</span>
+    </a>
+    <nav class="barra__enlaces" aria-label="Principal">
+      <a href="#esencia">Esencia</a>
+      <a href="#gastronomia">Gastronomía</a>
+      <a href="#carta">Carta</a>
+      <a href="#salon">Salón de eventos</a>
+      <a href="#galeria">Galería</a>
+      <a href="#ubicacion">Ubicación</a>
+    </nav>
+    <a class="boton boton--chico barra__reserva" href="#reservas">Reservar</a>
+    <button class="barra__menu" type="button" aria-expanded="false" aria-controls="menu" data-abrir-menu>Menú</button>
+  </header>
+
+  <div class="menu" id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menú de navegación" inert>
+    <button class="menu__cerrar" type="button" data-cerrar-menu>Cerrar</button>
+    <nav aria-label="Menú móvil">
+      <a href="#esencia">Esencia</a>
+      <a href="#gastronomia">Gastronomía</a>
+      <a href="#carta">Carta</a>
+      <a href="#salon">Salón de eventos</a>
+      <a href="#galeria">Galería</a>
+      <a href="#ubicacion">Ubicación</a>
+      <a href="#reservas">Reservas</a>
+    </nav>
+    <p>Calle Lambayeque 420, Moquegua</p>
+  </div>
+
+  <main id="contenido">
+
+    <!-- 1. PORTADA: restaurante y salón, a la par. Se encienden las brasas y las luces -->
+    <section class="portada" id="inicio" data-portada>
+      <div class="portada__escena">
+        <div class="mitad mitad--mesa">
+          <div class="mitad__camara" data-camara>
+            <img class="mitad__foto" src="img/portada-2200.webp" srcset="img/portada-900.webp 900w, img/portada-2200.webp 2200w" sizes="(min-aspect-ratio: 1/1) 95vw, 100vw" width="2200" height="1467" alt="Pollo a la brasa dorándose en el espiedo" fetchpriority="high">
+            <div class="mitad__noche" aria-hidden="true"></div>
+            <img class="mitad__luces" src="img/portada-chispas.webp" width="1400" height="934" alt="" aria-hidden="true">
+          </div>
+          <div class="mitad__texto" data-portada-texto>
+            <h1 class="portada__frase"><span class="linea"><span>El arte de disfrutar.</span></span><span class="solo-lector"> El placer de celebrar.</span></h1>
+            <p><strong>Restaurante.</strong> Gastronomía excepcional para momentos inolvidables.</p>
+            <div class="acciones">
+              <a class="boton" data-wa="mesa" href="https://wa.me/51920804087" target="_blank" rel="noopener">Reservar una mesa</a>
+              <a class="boton boton--texto" href="#esencia">Explorar experiencia</a>
+            </div>
+          </div>
+        </div>
+        <div class="mitad mitad--fiesta">
+          <div class="mitad__camara" data-camara>
+            <img class="mitad__foto" src="img/salon-encendido-1800.webp" srcset="img/salon-encendido-900.webp 900w, img/salon-encendido-1800.webp 1800w" sizes="(min-aspect-ratio: 1/1) 62vw, 100vw" width="1800" height="2400" alt="Salón de eventos con techo estrellado, lámparas encendidas y mesas vestidas de rojo" fetchpriority="high">
+            <div class="mitad__noche" aria-hidden="true"></div>
+            <img class="mitad__luces" src="img/salon-luces.webp" width="1100" height="1467" alt="" aria-hidden="true">
+          </div>
+          <div class="mitad__texto" data-portada-texto>
+            <p class="portada__frase" aria-hidden="true"><span class="linea"><span>El placer de celebrar.</span></span></p>
+            <p><strong>Salón de eventos.</strong> Espacios diseñados para celebrar lo extraordinario.</p>
+            <div class="acciones">
+              <a class="boton" data-wa="evento" href="https://wa.me/51920804087" target="_blank" rel="noopener">Planifica tu evento</a>
+              <a class="boton boton--texto" href="#salon">Conocer el salón</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. NUESTRA ESENCIA -->
+    <section class="esencia claro" id="esencia">
+      <div class="reticula">
+        <h2 class="esencia__titulo" data-aparece>Una experiencia que trasciende el sabor.</h2>
+        <figure class="esencia__foto marco" data-cortina>
+          <img data-deriva src="img/servicio-1800.webp" srcset="img/servicio-800.webp 800w, img/servicio-1800.webp 1800w" sizes="(min-width: 60em) 58vw, 100vw" width="1800" height="1200" alt="Manos de un mozo sirviendo un plato" loading="lazy">
+        </figure>
+        <p class="esencia__texto entrada" data-aparece>En La Gran Alameda, cada detalle está pensado para ofrecer mucho más que una comida. Somos un espacio donde la gastronomía, la hospitalidad y los momentos especiales se encuentran para crear experiencias memorables.</p>
+
+        <dl class="pilares">
+          <div data-aparece>
+            <dt>Gastronomía</dt>
+            <dd>Sabores cuidadosamente preparados y una propuesta que celebra nuestra tradición.</dd>
+          </div>
+          <div data-aparece>
+            <dt>Hospitalidad</dt>
+            <dd>Atención cálida, personalizada y de calidad.</dd>
+          </div>
+          <div data-aparece>
+            <dt>Exclusividad</dt>
+            <dd>Ambientes diseñados para disfrutar de cada ocasión.</dd>
+          </div>
+        </dl>
+        <figure class="esencia__ventana ventana" data-aparece>
+          <img src="img/detalle-cascada-700.webp" width="700" height="817" alt="Cascada de luces doradas en el centro del salón" loading="lazy">
+        </figure>
+      </div>
+    </section>
+
+    <!-- 3. EXPERIENCIA GASTRONÓMICA -->
+    <section class="cocina" id="gastronomia">
+      <div class="cocina__fuego">
+        <img data-deriva src="img/brasas-1800.webp" srcset="img/brasas-800.webp 800w, img/brasas-1800.webp 1800w" sizes="100vw" width="1800" height="1200" alt="Pollos girando sobre las brasas encendidas" loading="lazy">
+        <h2 data-aparece>El placer está en cada detalle.</h2>
+      </div>
+
+      <article class="plato plato--pollo reticula">
+        <figure class="marco" data-cortina>
+          <img src="img/pollo2-1800.webp" srcset="img/pollo2-800.webp 800w, img/pollo2-1800.webp 1800w" sizes="(min-width: 60em) 68vw, 100vw" width="1800" height="1200" alt="Pollo dorado a la brasa sobre la rejilla" loading="lazy">
+        </figure>
+        <div class="plato__texto" data-aparece>
+          <h3>Pollo a la brasa</h3>
+          <p>Una propuesta irresistible, con ese sabor característico que invita a compartir.</p>
+        </div>
+      </article>
+
+      <article class="plato plato--cordero reticula">
+        <div class="plato__texto" data-aparece>
+          <h3>Parrilla de cordero</h3>
+          <p>Una experiencia de sabor, tradición y preparación cuidadosamente elaborada.</p>
+        </div>
+        <figure class="marco" data-cortina>
+          <img src="img/cordero2-800.webp" width="800" height="863" alt="Costillas de cordero a la parrilla servidas en plato de hierro" loading="lazy">
+        </figure>
+      </article>
+
+      <article class="plato plato--tradicional reticula">
+        <figure class="marco" data-cortina>
+          <img data-deriva src="img/criolla-1800.webp" srcset="img/criolla-800.webp 800w, img/criolla-1800.webp 1800w" sizes="100vw" width="1800" height="1012" alt="Mesa con platos de cocina tradicional, limón y caldo" loading="lazy">
+        </figure>
+        <div class="plato__texto" data-aparece>
+          <h3>Cocina tradicional</h3>
+          <p>Platos que celebran nuestra gastronomía y mantienen viva la esencia de los sabores de siempre.</p>
+        </div>
+        <a class="boton" href="#carta" data-aparece>Descubrir nuestra propuesta</a>
+      </article>
+    </section>
+
+    <!-- CARTA VIRTUAL INTERACTIVA (los platos se editan en js/carta.js) -->
+    <section class="carta" id="carta">
+      <div class="reticula">
+        <div class="carta__cabeza">
+          <h2 data-aparece>Nuestra carta, plato a plato.</h2>
+          <p data-aparece>Toca un plato para verlo y añádelo a tu selección. Los precios y la disponibilidad te los confirmamos por WhatsApp.</p>
+          <div class="filtros" role="group" aria-label="Filtrar la carta" data-carta-filtros></div>
+        </div>
+        <div class="carta__visor">
+          <div class="carta__fotos" data-carta-fotos aria-hidden="true"></div>
+          <p class="carta__pie"><span data-carta-nombre aria-live="polite">Pollo a la brasa</span> <span>Imagen referencial</span></p>
+        </div>
+        <div class="carta__lado">
+          <ul class="carta__lista" data-carta-lista></ul>
+          <noscript><p>Pollo a la brasa, parrillas de cordero, res, chancho y pollo, brochetas, lomo fino, salchipapa y cocina tradicional. Consulta la carta al 920 804 087.</p></noscript>
+          <div class="carta__cuenta" data-carta-cuenta>
+            <p data-carta-resumen aria-live="polite">Aún no has elegido ningún plato.</p>
+            <a class="boton" data-wa="mesa" data-carta-enviar href="https://wa.me/51920804087" target="_blank" rel="noopener">Consultar por WhatsApp</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. SALÓN DE EVENTOS -->
+    <section class="salon" id="salon">
+      <div class="apertura" data-apertura>
+        <div class="apertura__escena">
+          <h2 data-apertura-titulo>Los grandes momentos merecen un escenario extraordinario.</h2>
+          <div class="apertura__led" data-apertura-led aria-hidden="true"></div>
+          <div class="apertura__vista" data-apertura-vista>
+            <img src="img/salon-lleno-1800.webp" srcset="img/salon-lleno-900.webp 900w, img/salon-lleno-1800.webp 1800w" sizes="100vw" width="1800" height="2400" alt="El salón de La Gran Alameda lleno de invitados durante un evento" loading="lazy">
+          </div>
+          <div class="apertura__texto" data-apertura-texto>
+            <p>En La Gran Alameda convertimos tus celebraciones en experiencias inolvidables. Nuestro salón de eventos es el espacio ideal para compartir, celebrar y crear recuerdos que perduran.</p>
+            <a class="boton" data-wa="evento" href="https://wa.me/51920804087" target="_blank" rel="noopener">Planifica tu evento</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="celebra">
+        <h2 data-aparece>Un escenario para cada celebración.</h2>
+        <ul class="ventanales" data-ventanales>
+          <li class="es-activa">
+            <button type="button" aria-expanded="true"><span class="ventana"><img src="img/boda-800.webp" width="800" height="533" alt="Mesa de novios con velas y flores" loading="lazy"></span><span class="ventanales__nombre">Bodas</span></button>
+            <div class="ventanales__detalle"><p>El primer baile, bajo un cielo de luces.</p><a data-wa="evento" data-tipo="Boda" href="https://wa.me/51920804087" target="_blank" rel="noopener">Consultar para una boda</a></div>
+          </li>
+          <li>
+            <button type="button" aria-expanded="false"><span class="ventana"><img src="img/cumple-800.webp" width="800" height="1201" alt="Torta de cumpleaños con velas encendidas" loading="lazy"></span><span class="ventanales__nombre">Cumpleaños</span></button>
+            <div class="ventanales__detalle"><p>Un año más merece una noche entera.</p><a data-wa="evento" data-tipo="Cumpleaños" href="https://wa.me/51920804087" target="_blank" rel="noopener">Consultar para un cumpleaños</a></div>
+          </li>
+          <li>
+            <button type="button" aria-expanded="false"><span class="ventana"><img src="img/aniv-800.webp" width="800" height="1066" alt="Mesa de aniversario con velas altas y flores oscuras" loading="lazy"></span><span class="ventanales__nombre">Aniversarios</span></button>
+            <div class="ventanales__detalle"><p>Volver a brindar por lo que perdura.</p><a data-wa="evento" data-tipo="Aniversario" href="https://wa.me/51920804087" target="_blank" rel="noopener">Consultar para un aniversario</a></div>
+          </li>
+          <li>
+            <button type="button" aria-expanded="false"><span class="ventana"><img src="img/brindis-800.webp" width="800" height="1199" alt="Familia brindando alrededor de la mesa" loading="lazy"></span><span class="ventanales__nombre">Celebraciones familiares</span></button>
+            <div class="ventanales__detalle"><p>La mesa larga donde todos tienen su lugar.</p><a data-wa="evento" data-tipo="Celebración familiar" href="https://wa.me/51920804087" target="_blank" rel="noopener">Consultar para la familia</a></div>
+          </li>
+          <li>
+            <button type="button" aria-expanded="false"><span class="ventana"><img src="img/salon-lleno-900.webp" width="900" height="1200" alt="Público sentado en el salón durante un evento institucional" loading="lazy"></span><span class="ventanales__nombre">Eventos institucionales</span></button>
+            <div class="ventanales__detalle"><p>Escenario, pantalla y sala para tu organización.</p><a data-wa="evento" data-tipo="Evento institucional" href="https://wa.me/51920804087" target="_blank" rel="noopener">Consultar para tu institución</a></div>
+          </li>
+          <li>
+            <button type="button" aria-expanded="false"><span class="ventana"><img src="img/privada-800.webp" width="800" height="533" alt="Mesa larga preparada para una cena privada" loading="lazy"></span><span class="ventanales__nombre">Reuniones privadas</span></button>
+            <div class="ventanales__detalle"><p>Un encuentro reservado, a tu medida.</p><a data-wa="evento" data-tipo="Reunión privada" href="https://wa.me/51920804087" target="_blank" rel="noopener">Consultar para una reunión</a></div>
+          </li>
+        </ul>
+        <p class="nota">Fotografías de ambientación referenciales, salvo la de eventos institucionales, tomada en nuestro salón.</p>
+      </div>
+
+      <div class="decerca reticula">
+        <h2 data-aparece>El salón, de cerca.</h2>
+        <figure class="decerca__video" data-aparece>
+          <video data-video muted loop playsinline preload="none" poster="video/salon-poster.webp" width="480" height="640" aria-label="Recorrido por el salón desde el balcón"><source src="video/salon.mp4" type="video/mp4"></video>
+          <figcaption>Vista desde el balcón</figcaption>
+        </figure>
+        <figure class="decerca__mesas" data-aparece>
+          <img src="img/detalle-mesas-700.webp" width="700" height="519" alt="Mesas redondas con manteles rojos, caminos dorados y sillas Tiffany" loading="lazy">
+          <figcaption>Mesas vestidas para la ocasión</figcaption>
+        </figure>
+        <figure class="decerca__lampara" data-aparece>
+          <img src="img/detalle-lamparas-700.webp" width="621" height="837" alt="Lámpara de tela con ondas iluminadas bajo el techo estrellado" loading="lazy">
+          <figcaption>Lámparas bajo el techo estrellado</figcaption>
+        </figure>
+        <figure class="decerca__ventanas" data-aparece>
+          <img src="img/detalle-ventanas-700.webp" width="700" height="700" alt="Ventanales en arco delineados con luz sobre cortinas de luces" loading="lazy">
+          <figcaption>Ventanales y cortinas de luz</figcaption>
+        </figure>
+        <figure class="decerca__escalera" data-aparece>
+          <img src="img/detalle-escalera-700.webp" width="700" height="800" alt="Escalera del escenario decorada con telas, flores y cintas doradas" loading="lazy">
+          <figcaption>Montaje del escenario</figcaption>
+        </figure>
+        <div class="decerca__cierre" data-aparece>
+          <p>Cuéntanos la fecha y el tipo de celebración. Te respondemos con la disponibilidad y las opciones.</p>
+          <a class="boton boton--grande" data-wa="evento" href="https://wa.me/51920804087" target="_blank" rel="noopener">Planifica tu evento</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. GALERÍA -->
+    <section class="galeria claro" id="galeria">
+      <div class="galeria__cabeza">
+        <h2 data-aparece>La mesa, la sala y la fiesta.</h2>
+        <div class="filtros" role="group" aria-label="Filtrar la galería" data-galeria-filtros>
+          <button type="button" data-cat="todas" aria-pressed="true">Todas</button>
+          <button type="button" data-cat="gastronomia" aria-pressed="false">Gastronomía</button>
+          <button type="button" data-cat="restaurante" aria-pressed="false">Restaurante</button>
+          <button type="button" data-cat="salon" aria-pressed="false">Salón de eventos</button>
+          <button type="button" data-cat="celebraciones" aria-pressed="false">Celebraciones</button>
+        </div>
+      </div>
+      <div class="galeria__muro" data-galeria>
+        <button type="button" data-cat="gastronomia" data-ref style="--r:1.5"><img src="img/cordero-1800.webp" srcset="img/cordero-800.webp 800w, img/cordero-1800.webp 1800w" sizes="(min-width: 48em) 60vw, 100vw" width="1800" height="1198" alt="Cordero a la parrilla sobre tabla de madera" loading="lazy"></button>
+        <button type="button" data-cat="gastronomia" data-ref style="--r:.67"><img src="img/brochetas2-800.webp" width="800" height="1200" alt="Brochetas dorándose a la parrilla" loading="lazy"></button>
+        <button type="button" data-cat="salon" style="--r:1.54"><img src="img/detalle-balcon-700.webp" width="700" height="456" alt="Balcón iluminado con vista al salón de eventos" loading="lazy"></button>
+        <button type="button" data-cat="celebraciones" data-ref style="--r:.75"><img src="img/boda2-800.webp" width="800" height="1066" alt="Velas y flores oscuras sobre una mesa de celebración" loading="lazy"></button>
+        <button type="button" data-cat="restaurante" data-ref style="--r:.67"><img src="img/aniv2-800.webp" width="800" height="1200" alt="Mesa de madera servida con luz cálida" loading="lazy"></button>
+        <button type="button" data-cat="restaurante" data-ref style="--r:1.44"><img src="img/plato-800.webp" width="800" height="556" alt="Plato servido en una mesa de madera a media luz" loading="lazy"></button>
+        <button type="button" data-cat="salon" style="--r:1.17"><img src="img/detalle-escenario-700.webp" width="700" height="596" alt="Escenario del salón durante una presentación" loading="lazy"></button>
+        <button type="button" data-cat="celebraciones" data-ref style="--r:.67"><img src="img/bodamesa-800.webp" width="800" height="1200" alt="Mesa larga de boda con velas y flores" loading="lazy"></button>
+        <button type="button" data-cat="gastronomia" data-ref style="--r:1.5"><img src="img/fuego-1800.webp" srcset="img/fuego-800.webp 800w, img/fuego-1800.webp 1800w" sizes="(min-width: 48em) 60vw, 100vw" width="1800" height="1200" alt="Chispas y brasas encendidas" loading="lazy"></button>
+      </div>
+    </section>
+
+    <!-- 7. UBICACIÓN -->
+    <section class="ubicacion" id="ubicacion">
+      <div class="reticula">
+        <h2 data-aparece>Un espacio especial en el corazón de Moquegua.</h2>
+        <div class="ubicacion__datos" data-aparece>
+          <address>
+            <strong>La Gran Alameda</strong>
+            Calle Lambayeque 420<br>Moquegua, Perú
+          </address>
+          <p>Frente al Parque La Alameda.</p>
+          <a class="boton" href="https://www.google.com/maps/dir/?api=1&amp;destination=Calle+Lambayeque+420+Moquegua+Peru" target="_blank" rel="noopener">Cómo llegar</a>
+        </div>
+        <div class="ubicacion__mapa">
+          <iframe title="Mapa de La Gran Alameda, Calle Lambayeque 420, Moquegua" src="https://www.google.com/maps?q=Calle%20Lambayeque%20420%2C%20Moquegua%2C%20Per%C3%BA&amp;z=17&amp;hl=es&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. RESERVAS Y CONTACTO -->
+    <section class="reservas" id="reservas">
+      <form class="reticula" data-reserva>
+        <h2 data-aparece>Tu próxima experiencia comienza aquí.</h2>
+        <fieldset class="reservas__motivo" data-aparece>
+          <legend class="solo-lector">¿En qué te ayudamos?</legend>
+          <label><input type="radio" name="motivo" value="mesa" checked><span>Reservar una mesa</span></label>
+          <label><input type="radio" name="motivo" value="evento"><span>Consultar por un evento</span></label>
+          <label><input type="radio" name="motivo" value="disponibilidad"><span>Solicitar disponibilidad</span></label>
+          <label><input type="radio" name="motivo" value="general"><span>Información general</span></label>
+        </fieldset>
+        <div class="reservas__datos" data-aparece>
+          <div class="campos">
+            <label>Fecha<input type="date" name="fecha"></label>
+            <label>Hora<input type="time" name="hora"></label>
+            <label>Personas<input type="number" name="personas" min="1" max="1000" inputmode="numeric"></label>
+          </div>
+          <p class="reservas__rotulo" id="rotulo-mensaje">Tu mensaje</p>
+          <p class="reservas__mensaje" data-mensaje aria-labelledby="rotulo-mensaje" aria-live="polite">Hola, quisiera información sobre las reservas en La Gran Alameda.</p>
+          <div class="acciones">
+            <button class="boton boton--grande" type="submit" aria-haspopup="dialog">Completar mi consulta</button>
+            <a class="telefono" data-tel href="tel:+51920804087">920 804 087</a>
+          </div>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <!-- 9. PIE -->
+  <footer class="pie">
+    <p class="pie__frase" data-aparece><span>La elegancia de compartir.</span> <span>El placer de disfrutar.</span></p>
+    <div class="reticula">
+      <img class="pie__logo" src="img/logo-oscuro.webp" width="720" height="732" alt="La Gran Alameda Restaurant" loading="lazy">
+      <p class="pie__texto">La Gran Alameda es un restaurante y salón de eventos en Moquegua, donde la buena mesa y las celebraciones comparten un mismo techo de luces.</p>
+      <nav aria-label="Pie de página">
+        <a href="#esencia">Esencia</a>
+        <a href="#gastronomia">Gastronomía</a>
+        <a href="#carta">Carta</a>
+        <a href="#salon">Salón de eventos</a>
+        <a href="#galeria">Galería</a>
+        <a href="#reservas">Reservas</a>
+      </nav>
+      <div class="pie__contacto">
+        <p>Calle Lambayeque 420<br>Moquegua, Perú</p>
+        <a data-wa="elegir" href="https://wa.me/51920804087" target="_blank" rel="noopener">Escribir por WhatsApp</a>
+        <div data-redes hidden></div>
+      </div>
+    </div>
+    <p class="pie__legal">© <span data-anio>2026</span> La Gran Alameda. Todos los derechos reservados. Fotografías referenciales: <a href="https://unsplash.com" target="_blank" rel="noopener">Unsplash</a>.</p>
+  </footer>
+
+  <a class="flotante" data-flotante data-wa="elegir" href="https://wa.me/51920804087" target="_blank" rel="noopener">WhatsApp</a>
+
+  <!-- CONSULTA DETALLADA: se completa antes de abrir WhatsApp (js/consulta.js) -->
+  <dialog class="consulta" data-consulta aria-labelledby="consulta-titulo">
+    <form novalidate>
+      <div class="consulta__cabeza">
+        <ol class="consulta__pasos" data-pasos aria-label="Pasos de la consulta"></ol>
+        <button class="consulta__cerrar" type="button" data-consulta-cerrar>Cerrar</button>
+      </div>
+      <div class="consulta__cuerpo" data-cuerpo>
+        <h2 id="consulta-titulo" tabindex="-1" data-titulo>¿En qué te ayudamos?</h2>
+        <p class="consulta__guia" data-guia aria-live="polite"></p>
+
+        <div class="consulta__motivos" data-paso="motivo">
+          <button type="button" data-motivo="mesa">Reservar una mesa</button>
+          <button type="button" data-motivo="evento">Consultar por un evento</button>
+          <button type="button" data-motivo="disponibilidad">Solicitar disponibilidad</button>
+          <button type="button" data-motivo="general">Información general</button>
+        </div>
+
+        <div data-paso="fecha" hidden>
+          <div class="ranuras" data-solo="evento disponibilidad" role="group" aria-label="Fechas posibles">
+            <button type="button" data-ranura="fecha" aria-pressed="true"><span>Fecha principal</span><strong>Elige un día</strong></button>
+            <button type="button" data-ranura="alterna" aria-pressed="false"><span>Segunda opción</span><strong>Opcional</strong></button>
+          </div>
+          <div class="calendario" role="group" aria-label="Calendario">
+            <div class="calendario__mes">
+              <button type="button" data-mes-antes aria-label="Mes anterior">Anterior</button>
+              <p data-mes aria-live="polite"></p>
+              <button type="button" data-mes-sigue aria-label="Mes siguiente">Siguiente</button>
+            </div>
+            <div class="calendario__semana" aria-hidden="true"><span>Lu</span><span>Ma</span><span>Mi</span><span>Ju</span><span>Vi</span><span>Sá</span><span>Do</span></div>
+            <div class="calendario__dias" data-dias></div>
+          </div>
+          <p class="consulta__error" data-error="fecha" role="alert" hidden></p>
+          <div class="consulta__campos">
+            <div class="opciones" data-solo="evento disponibilidad">
+              <label><input type="checkbox" name="flexible"><span>Mi fecha es flexible</span></label>
+            </div>
+            <div class="consulta__par">
+              <div>
+                <label class="consulta__campo"><span data-rotulo-hora>Hora</span><input type="time" name="hora" aria-describedby="error-hora"></label>
+                <p class="consulta__error" id="error-hora" data-error="hora" role="alert" hidden></p>
+              </div>
+              <label class="consulta__campo" data-solo="evento"><span>Hora de término (opcional)</span><input type="time" name="termino"></label>
+            </div>
+          </div>
+        </div>
+
+        <div data-paso="detalles" hidden>
+          <div class="consulta__campos">
+            <div class="consulta__par" data-solo="mesa">
+              <div class="contador" data-contador="adultos" role="group" aria-label="Adultos"><span>Adultos</span><div><button type="button" aria-label="Un adulto menos">−</button><output aria-live="polite">2</output><button type="button" aria-label="Un adulto más">+</button></div></div>
+              <div class="contador" data-contador="ninos" role="group" aria-label="Niños"><span>Niños</span><div><button type="button" aria-label="Un niño menos">−</button><output aria-live="polite">0</output><button type="button" aria-label="Un niño más">+</button></div></div>
+            </div>
+            <fieldset data-solo="mesa">
+              <legend>¿Celebran algo? (opcional)</legend>
+              <div class="opciones" data-ocasiones></div>
+            </fieldset>
+            <fieldset data-solo="evento">
+              <legend>Tipo de evento</legend>
+              <div class="opciones" data-tipos></div>
+              <p class="consulta__error" data-error="tipo" role="alert" hidden></p>
+            </fieldset>
+            <fieldset data-solo="disponibilidad">
+              <legend>Espacio</legend>
+              <div class="opciones" data-espacios></div>
+              <p class="consulta__error" data-error="espacio" role="alert" hidden></p>
+            </fieldset>
+            <div data-solo="evento disponibilidad">
+              <label class="consulta__campo"><span data-rotulo-invitados>Número de invitados (aproximado)</span><input type="number" name="invitados" min="1" max="5000" inputmode="numeric" aria-describedby="error-invitados"></label>
+              <p class="consulta__error" id="error-invitados" data-error="invitados" role="alert" hidden></p>
+            </div>
+            <fieldset data-solo="evento">
+              <legend>¿Sobre qué quieres información? (opcional)</legend>
+              <div class="opciones" data-temas></div>
+            </fieldset>
+            <label class="consulta__campo" data-solo="mesa evento disponibilidad"><span>Comentarios (opcional)</span><textarea name="comentarios" maxlength="500" rows="3" placeholder="Algo que debamos tener en cuenta"></textarea></label>
+            <div data-solo="general">
+              <label class="consulta__campo"><span>Tu consulta</span><textarea name="duda" maxlength="600" rows="5" aria-describedby="error-duda"></textarea></label>
+              <p class="consulta__error" id="error-duda" data-error="duda" role="alert" hidden></p>
+            </div>
+          </div>
+        </div>
+
+        <div data-paso="envio" hidden>
+          <dl class="resumen" data-resumen></dl>
+          <div class="consulta__campos">
+            <div>
+              <label class="consulta__campo"><span>Tu nombre</span><input type="text" name="nombre" autocomplete="name" maxlength="80" aria-describedby="error-nombre"></label>
+              <p class="consulta__error" id="error-nombre" data-error="nombre" role="alert" hidden></p>
+            </div>
+            <p class="nota">La reserva queda confirmada cuando te respondamos por WhatsApp. Esta página no guarda tus datos.</p>
+          </div>
+        </div>
+      </div>
+      <div class="consulta__pie" data-pie hidden>
+        <button class="consulta__atras" type="button" data-atras>Atrás</button>
+        <p data-avance></p>
+        <button class="boton" type="submit" data-seguir>Continuar</button>
+        <a class="boton" data-enviar href="https://wa.me/51920804087" target="_blank" rel="noopener" hidden>Enviar por WhatsApp</a>
+      </div>
+    </form>
+  </dialog>
+
+  <dialog class="visor" data-visor aria-label="Fotografía ampliada">
+    <img data-visor-img src="img/cordero-800.webp" alt="">
+    <p data-visor-texto></p>
+    <div class="visor__controles">
+      <button type="button" data-visor-prev>Anterior</button>
+      <button type="button" data-visor-sig>Siguiente</button>
+      <button type="button" data-visor-cerrar>Cerrar</button>
+    </div>
+  </dialog>
+
+  <script src="js/vendor/gsap.min.js" defer></script>
+  <script src="js/vendor/ScrollTrigger.min.js" defer></script>
+  <script src="js/config.js" defer></script>
+  <script src="js/carta.js" defer></script>
+  <script src="js/contacto.js" defer></script>
+  <script src="js/interaccion.js" defer></script>
+  <script src="js/consulta.js" defer></script>
+  <script src="js/movimiento.js" defer></script>
+</body>
+</html>
