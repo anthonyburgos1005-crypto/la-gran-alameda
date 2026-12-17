@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>La Gran Alameda | Restaurante y salón de eventos en Moquegua</title>
-  <meta name="description" content="Restaurante en Moquegua con pollo a la brasa, parrillas y cocina tradicional, y salón de eventos para bodas, cumpleaños y celebraciones. Calle Lambayeque 420, frente al Parque La Alameda.">
+  <meta name="description" content="Restaurante en Moquegua: parrillas de pollo, cerdo y res, criollos, entradas y sopas, con delivery. Salón de eventos con catering, sonido, luces y decoración. Calle Lambayeque 420, frente al Parque La Alameda.">
   <meta name="theme-color" content="#12110f">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="es_PE">
@@ -30,7 +30,10 @@
     "image": "https://anthonyburgos1005-crypto.github.io/la-gran-alameda/img/compartir.jpg",
     "url": "https://anthonyburgos1005-crypto.github.io/la-gran-alameda/",
     "telephone": "+51 920 804 087",
-    "servesCuisine": ["Peruana", "Parrillas", "Pollo a la brasa"],
+    "servesCuisine": ["Peruana", "Parrillas", "Criolla"],
+    "hasMenu": "https://anthonyburgos1005-crypto.github.io/la-gran-alameda/carta-la-gran-alameda.pdf",
+    "paymentAccepted": "Efectivo, Yape, Plin",
+    "currenciesAccepted": "PEN",
     "acceptsReservations": true,
     "address": {
       "@type": "PostalAddress",
@@ -121,7 +124,7 @@
       <div class="reticula">
         <h2 class="esencia__titulo" data-aparece>Una experiencia que trasciende el sabor.</h2>
         <figure class="esencia__foto marco" data-cortina>
-          <img data-deriva src="img/servicio-1800.webp" srcset="img/servicio-800.webp 800w, img/servicio-1800.webp 1800w" sizes="(min-width: 60em) 58vw, 100vw" width="1800" height="1200" alt="Manos de un mozo sirviendo un plato" loading="lazy">
+          <img data-deriva src="img/local-salon.webp" width="570" height="427" alt="Salón del restaurante La Gran Alameda con mesas de madera, bancas y ventanales" loading="lazy">
         </figure>
         <p class="esencia__texto entrada" data-aparece>En La Gran Alameda, cada detalle está pensado para ofrecer mucho más que una comida. Somos un espacio donde la gastronomía, la hospitalidad y los momentos especiales se encuentran para crear experiencias memorables.</p>
 
@@ -150,6 +153,24 @@
       <div class="cocina__fuego">
         <img data-deriva src="img/brasas-1800.webp" srcset="img/brasas-800.webp 800w, img/brasas-1800.webp 1800w" sizes="100vw" width="1800" height="1200" alt="Pollos girando sobre las brasas encendidas" loading="lazy">
         <h2 data-aparece>El placer está en cada detalle.</h2>
+      </div>
+
+      <div class="restaurante reticula">
+        <div class="restaurante__texto">
+          <p class="entrada" data-aparece>La Gran Alameda es el lugar ideal para disfrutar de una experiencia gastronómica excepcional en la ciudad de Moquegua. Frente al Parque La Alameda, con un ambiente agradable y acogedor para compartir con amigos, familiares o compañeros de trabajo.</p>
+          <p data-aparece>Nuestra especialidad son las parrillas de pollo, cerdo y res, preparadas con ingredientes seleccionados y el sabor que nos distingue. Además, contamos con una amplia carta que incluye entradas, sopas, ensaladas, platos de fondo y diversas opciones para todos los gustos.</p>
+          <p data-aparece>También hacemos delivery, para que disfrutes de nuestros mejores sabores donde te encuentres.</p>
+          <div class="acciones" data-aparece>
+            <a class="boton" href="#carta">Ver la carta</a>
+            <a class="boton boton--texto" data-wa="delivery" href="https://wa.me/51920804087" target="_blank" rel="noopener">Pedir delivery</a>
+          </div>
+        </div>
+        <figure class="restaurante__alta marco" data-cortina>
+          <img src="img/mesa-parrilla.webp" width="570" height="760" alt="Parrilla servida junto a la ventana, con vista a los árboles del parque" loading="lazy">
+        </figure>
+        <figure class="restaurante__baja marco" data-cortina>
+          <img src="img/mesa-palta.webp" width="570" height="760" alt="Ensalada de palta y jarra de jugo sobre una mesa junto a la ventana" loading="lazy">
+        </figure>
       </div>
 
       <article class="plato plato--pollo reticula">
@@ -184,24 +205,39 @@
       </article>
     </section>
 
-    <!-- CARTA VIRTUAL INTERACTIVA (los platos se editan en js/carta.js) -->
+    <!-- CARTA INTERACTIVA (los platos y precios se editan en js/carta.js) -->
     <section class="carta" id="carta">
       <div class="reticula">
         <div class="carta__cabeza">
           <h2 data-aparece>Nuestra carta, plato a plato.</h2>
-          <p data-aparece>Toca un plato para verlo y añádelo a tu selección. Los precios y la disponibilidad te los confirmamos por WhatsApp.</p>
-          <div class="filtros" role="group" aria-label="Filtrar la carta" data-carta-filtros></div>
+          <p data-aparece>Elige una sección, toca un plato para verlo y arma tu pedido. Lo envías por WhatsApp para delivery o junto con tu reserva.</p>
+          <div class="carta__herramientas" data-aparece>
+            <label class="carta__buscar"><span class="solo-lector">Buscar en la carta</span><input type="search" placeholder="Buscar un plato" autocomplete="off" data-carta-buscar></label>
+            <a class="carta__pdf" href="carta-la-gran-alameda.pdf" target="_blank" rel="noopener">Ver la carta en PDF</a>
+          </div>
+          <div class="filtros carta__filtros" role="group" aria-label="Secciones de la carta" data-carta-filtros></div>
         </div>
         <div class="carta__visor">
           <div class="carta__fotos" data-carta-fotos aria-hidden="true"></div>
-          <p class="carta__pie"><span data-carta-nombre aria-live="polite">Pollo a la brasa</span> <span>Imagen referencial</span></p>
+          <p class="carta__pie"><span data-carta-nombre aria-live="polite">Parrillas</span> <span data-carta-origen>Foto de La Gran Alameda</span></p>
         </div>
         <div class="carta__lado">
+          <p class="carta__nota" data-carta-nota aria-live="polite" hidden></p>
           <ul class="carta__lista" data-carta-lista></ul>
-          <noscript><p>Pollo a la brasa, parrillas de cordero, res, chancho y pollo, brochetas, lomo fino, salchipapa y cocina tradicional. Consulta la carta al 920 804 087.</p></noscript>
+          <noscript><p>Parrillas de pollo, cerdo, res y cordero, brochetas, costillares, lomo, bistec, pollos, salchipapas, entradas y sopas. <a href="carta-la-gran-alameda.pdf">Ver la carta en PDF</a> o pide al 920 804 087.</p></noscript>
           <div class="carta__cuenta" data-carta-cuenta>
-            <p data-carta-resumen aria-live="polite">Aún no has elegido ningún plato.</p>
-            <a class="boton" data-wa="mesa" data-carta-enviar href="https://wa.me/51920804087" target="_blank" rel="noopener">Consultar por WhatsApp</a>
+            <div class="carta__total">
+              <p data-carta-resumen aria-live="polite">Aún no has elegido ningún plato.</p>
+              <button class="carta__ver" type="button" aria-expanded="false" aria-controls="carta-pedido" data-carta-ver hidden>Ver pedido</button>
+            </div>
+            <div class="carta__detalle" id="carta-pedido" data-carta-detalle hidden>
+              <ul></ul>
+              <button class="carta__vaciar" type="button" data-carta-vaciar>Vaciar pedido</button>
+            </div>
+            <div class="acciones">
+              <a class="boton" data-wa="delivery" data-carta-enviar href="https://wa.me/51920804087" target="_blank" rel="noopener">Pedir delivery</a>
+              <a class="boton boton--texto" data-wa="mesa" href="https://wa.me/51920804087" target="_blank" rel="noopener">Reservar mesa con este pedido</a>
+            </div>
           </div>
         </div>
       </div>
@@ -221,6 +257,21 @@
             <a class="boton" data-wa="evento" href="https://wa.me/51920804087" target="_blank" rel="noopener">Planifica tu evento</a>
           </div>
         </div>
+      </div>
+
+      <div class="servicios reticula">
+        <h2 data-aparece>Todo lo que tu evento necesita, en un solo lugar.</h2>
+        <dl class="servicios__lista">
+          <div data-aparece><dt>Catering</dt><dd>Banquetes, bocaditos y barra de tragos.</dd></div>
+          <div data-aparece><dt>Tecnología</dt><dd>Sonido profesional, luces DJ y pantallas LED.</dd></div>
+          <div data-aparece><dt>Decoración</dt><dd>Mobiliario moderno y arreglos florales personalizados.</dd></div>
+          <div data-aparece><dt>Logística</dt><dd>Estacionamiento público en el área.</dd></div>
+        </dl>
+        <figure class="servicios__foto marco" data-cortina>
+          <img src="img/evento-mesa.webp" width="570" height="427" alt="Mesa redonda montada con platos dorados, copas y velas" loading="lazy">
+          <figcaption>Montaje en nuestro salón</figcaption>
+        </figure>
+        <p class="servicios__pago" data-aparece>Aceptamos efectivo en soles, Yape y Plin.</p>
       </div>
 
       <div class="celebra">
@@ -286,7 +337,7 @@
     <!-- 6. GALERÍA -->
     <section class="galeria claro" id="galeria">
       <div class="galeria__cabeza">
-        <h2 data-aparece>La mesa, la sala y la fiesta.</h2>
+        <h2 data-aparece>Así se vive La Gran Alameda.</h2>
         <div class="filtros" role="group" aria-label="Filtrar la galería" data-galeria-filtros>
           <button type="button" data-cat="todas" aria-pressed="true">Todas</button>
           <button type="button" data-cat="gastronomia" aria-pressed="false">Gastronomía</button>
@@ -296,15 +347,17 @@
         </div>
       </div>
       <div class="galeria__muro" data-galeria>
-        <button type="button" data-cat="gastronomia" data-ref style="--r:1.5"><img src="img/cordero-1800.webp" srcset="img/cordero-800.webp 800w, img/cordero-1800.webp 1800w" sizes="(min-width: 48em) 60vw, 100vw" width="1800" height="1198" alt="Cordero a la parrilla sobre tabla de madera" loading="lazy"></button>
-        <button type="button" data-cat="gastronomia" data-ref style="--r:.67"><img src="img/brochetas2-800.webp" width="800" height="1200" alt="Brochetas dorándose a la parrilla" loading="lazy"></button>
-        <button type="button" data-cat="salon" style="--r:1.54"><img src="img/detalle-balcon-700.webp" width="700" height="456" alt="Balcón iluminado con vista al salón de eventos" loading="lazy"></button>
-        <button type="button" data-cat="celebraciones" data-ref style="--r:.75"><img src="img/boda2-800.webp" width="800" height="1066" alt="Velas y flores oscuras sobre una mesa de celebración" loading="lazy"></button>
-        <button type="button" data-cat="restaurante" data-ref style="--r:.67"><img src="img/aniv2-800.webp" width="800" height="1200" alt="Mesa de madera servida con luz cálida" loading="lazy"></button>
-        <button type="button" data-cat="restaurante" data-ref style="--r:1.44"><img src="img/plato-800.webp" width="800" height="556" alt="Plato servido en una mesa de madera a media luz" loading="lazy"></button>
-        <button type="button" data-cat="salon" style="--r:1.17"><img src="img/detalle-escenario-700.webp" width="700" height="596" alt="Escenario del salón durante una presentación" loading="lazy"></button>
-        <button type="button" data-cat="celebraciones" data-ref style="--r:.67"><img src="img/bodamesa-800.webp" width="800" height="1200" alt="Mesa larga de boda con velas y flores" loading="lazy"></button>
-        <button type="button" data-cat="gastronomia" data-ref style="--r:1.5"><img src="img/fuego-1800.webp" srcset="img/fuego-800.webp 800w, img/fuego-1800.webp 1800w" sizes="(min-width: 48em) 60vw, 100vw" width="1800" height="1200" alt="Chispas y brasas encendidas" loading="lazy"></button>
+        <button type="button" data-cat="gastronomia" style="--r:.75"><img src="img/mesa-parrilla.webp" width="570" height="760" alt="Parrilla con chorizos servida junto a la ventana" loading="lazy"></button>
+        <button type="button" data-cat="restaurante" style="--r:1.335"><img src="img/local-bancas.webp" width="570" height="427" alt="Salón del restaurante con bancas, mesas de madera y ventanales" loading="lazy"></button>
+        <button type="button" data-cat="gastronomia" style="--r:.75"><img src="img/mesa-palta.webp" width="570" height="760" alt="Ensalada de palta y jugo con vista al parque" loading="lazy"></button>
+        <button type="button" data-cat="salon" style="--r:1.335"><img src="img/evento-techo.webp" width="570" height="427" alt="Salón de eventos con techo estrellado, ventanales iluminados y mesas montadas" loading="lazy"></button>
+        <button type="button" data-cat="celebraciones" style="--r:1.335"><img src="img/evento-mesa.webp" width="570" height="427" alt="Mesa de celebración con vajilla dorada y velas" loading="lazy"></button>
+        <button type="button" data-cat="restaurante" style="--r:1.335"><img src="img/local-entrada.webp" width="570" height="427" alt="Ambiente del restaurante con bancas y luz cálida" loading="lazy"></button>
+        <button type="button" data-cat="gastronomia" style="--r:1.335"><img src="img/mesa-pollo.webp" width="570" height="427" alt="Parrilla de pollo con verduras, papas y ensalada" loading="lazy"></button>
+        <button type="button" data-cat="salon" style="--r:1.335"><img src="img/evento-salon.webp" width="570" height="427" alt="Salón de eventos montado, visto desde la escalera" loading="lazy"></button>
+        <button type="button" data-cat="celebraciones" style="--r:1.335"><img src="img/evento-trono.webp" width="570" height="427" alt="Decoración con sillón blanco, rosas rojas y globos" loading="lazy"></button>
+        <button type="button" data-cat="restaurante" style="--r:1.335"><img src="img/local-mesa.webp" width="570" height="427" alt="Mesa familiar de madera en el restaurante" loading="lazy"></button>
+        <button type="button" data-cat="salon" style="--r:1.335"><img src="img/evento-pasillo.webp" width="570" height="427" alt="Pasillo central del salón de eventos decorado con flores" loading="lazy"></button>
       </div>
     </section>
 
@@ -317,7 +370,7 @@
             <strong>La Gran Alameda</strong>
             Calle Lambayeque 420<br>Moquegua, Perú
           </address>
-          <p>Frente al Parque La Alameda.</p>
+          <p>Frente al Parque La Alameda. También hacemos delivery.<br>Aceptamos efectivo en soles, Yape y Plin.</p>
           <a class="boton" href="https://www.google.com/maps/dir/?api=1&amp;destination=Calle+Lambayeque+420+Moquegua+Peru" target="_blank" rel="noopener">Cómo llegar</a>
         </div>
         <div class="ubicacion__mapa">
@@ -335,6 +388,7 @@
           <label><input type="radio" name="motivo" value="mesa" checked><span>Reservar una mesa</span></label>
           <label><input type="radio" name="motivo" value="evento"><span>Consultar por un evento</span></label>
           <label><input type="radio" name="motivo" value="disponibilidad"><span>Solicitar disponibilidad</span></label>
+          <label><input type="radio" name="motivo" value="delivery"><span>Pedir delivery</span></label>
           <label><input type="radio" name="motivo" value="general"><span>Información general</span></label>
         </fieldset>
         <div class="reservas__datos" data-aparece>
@@ -394,6 +448,7 @@
           <button type="button" data-motivo="mesa">Reservar una mesa</button>
           <button type="button" data-motivo="evento">Consultar por un evento</button>
           <button type="button" data-motivo="disponibilidad">Solicitar disponibilidad</button>
+          <button type="button" data-motivo="delivery">Pedir delivery</button>
           <button type="button" data-motivo="general">Información general</button>
         </div>
 
@@ -454,7 +509,29 @@
               <legend>¿Sobre qué quieres información? (opcional)</legend>
               <div class="opciones" data-temas></div>
             </fieldset>
-            <label class="consulta__campo" data-solo="mesa evento disponibilidad"><span>Comentarios (opcional)</span><textarea name="comentarios" maxlength="500" rows="3" placeholder="Algo que debamos tener en cuenta"></textarea></label>
+            <div data-solo="delivery">
+              <label class="consulta__campo"><span>Dirección de entrega</span><input type="text" name="direccion" autocomplete="street-address" maxlength="140" aria-describedby="error-direccion"></label>
+              <p class="consulta__error" id="error-direccion" data-error="direccion" role="alert" hidden></p>
+            </div>
+            <label class="consulta__campo" data-solo="delivery"><span>Referencia (opcional)</span><input type="text" name="referencia" maxlength="140" placeholder="Por ejemplo: frente a la bodega, puerta verde"></label>
+            <fieldset data-solo="delivery">
+              <legend>¿Para cuándo?</legend>
+              <div class="opciones">
+                <label><input type="radio" name="cuando" value="Lo antes posible" checked><span>Lo antes posible</span></label>
+                <label><input type="radio" name="cuando" value="Programar hora"><span>Programar una hora</span></label>
+              </div>
+              <div class="consulta__sub" data-programar hidden>
+                <label class="consulta__campo"><span>Hora de entrega</span><input type="time" name="horaEntrega" aria-describedby="error-horaEntrega"></label>
+                <p class="consulta__error" id="error-horaEntrega" data-error="horaEntrega" role="alert" hidden></p>
+              </div>
+            </fieldset>
+            <fieldset data-solo="delivery">
+              <legend>Forma de pago</legend>
+              <div class="opciones" data-pagos></div>
+              <p class="consulta__error" data-error="pago" role="alert" hidden></p>
+              <label class="consulta__campo consulta__sub" data-vuelto hidden><span>¿Con cuánto pagarás? (opcional)</span><input type="text" name="vuelto" inputmode="decimal" maxlength="20" placeholder="Por ejemplo: S/ 100"></label>
+            </fieldset>
+            <label class="consulta__campo" data-solo="mesa evento disponibilidad delivery"><span>Comentarios (opcional)</span><textarea name="comentarios" maxlength="500" rows="3" placeholder="Algo que debamos tener en cuenta"></textarea></label>
             <div data-solo="general">
               <label class="consulta__campo"><span>Tu consulta</span><textarea name="duda" maxlength="600" rows="5" aria-describedby="error-duda"></textarea></label>
               <p class="consulta__error" id="error-duda" data-error="duda" role="alert" hidden></p>
@@ -463,13 +540,14 @@
         </div>
 
         <div data-paso="envio" hidden>
+          <p class="consulta__error" data-error="pedido" role="alert" hidden></p>
           <dl class="resumen" data-resumen></dl>
           <div class="consulta__campos">
             <div>
               <label class="consulta__campo"><span>Tu nombre</span><input type="text" name="nombre" autocomplete="name" maxlength="80" aria-describedby="error-nombre"></label>
               <p class="consulta__error" id="error-nombre" data-error="nombre" role="alert" hidden></p>
             </div>
-            <p class="nota">La reserva queda confirmada cuando te respondamos por WhatsApp. Esta página no guarda tus datos.</p>
+            <p class="nota">Tu pedido o reserva queda confirmado cuando te respondamos por WhatsApp. Esta página no guarda tus datos.</p>
           </div>
         </div>
       </div>
@@ -497,6 +575,7 @@
   <script src="js/config.js" defer></script>
   <script src="js/carta.js" defer></script>
   <script src="js/contacto.js" defer></script>
+  <script src="js/carta-interactiva.js" defer></script>
   <script src="js/interaccion.js" defer></script>
   <script src="js/consulta.js" defer></script>
   <script src="js/movimiento.js" defer></script>

@@ -23,13 +23,14 @@
       mesa: { t: "Cuéntanos de tu mesa.", g: "Así podemos responderte con todo listo." },
       evento: { t: "Cuéntanos de tu evento.", g: "Con esto te respondemos con opciones concretas." },
       disponibilidad: { t: "¿Para qué lo necesitas?", g: "Indícanos el espacio y cuántos serán." },
-      general: { t: "¿Qué te gustaría saber?", g: "Escribe tu consulta con tus palabras." }
+      general: { t: "¿Qué te gustaría saber?", g: "Escribe tu consulta con tus palabras." },
+      delivery: { t: "¿A dónde te lo llevamos?", g: "El costo y el tiempo de entrega te los confirmamos por WhatsApp." }
     },
     envio: { t: "Revisa y envía.", g: "Si algo no está bien, puedes modificarlo antes de enviar." }
   };
   const NOMBRES = { motivo: "Motivo", fecha: "Fecha", detalles: "Detalles", envio: "Envío" };
-  const MOTIVOS = { mesa: "Reservar una mesa", evento: "Consultar por un evento", disponibilidad: "Solicitar disponibilidad", general: "Información general" };
-  const pasos = () => (S.motivo === "general" ? ["motivo", "detalles", "envio"] : ["motivo", "fecha", "detalles", "envio"]);
+  const sinFecha = (m) => m === "general" || m === "delivery";
+  const pasos = () => (sinFecha(S.motivo) ? ["motivo", "detalles", "envio"] : ["motivo", "fecha", "detalles", "envio"]);
 
   /* ---------- Fechas ---------- */
   const iso = (d) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
@@ -118,6 +119,12 @@
   opciones("[data-tipos]", "tipo", "radio", C.tiposDeEvento);
   opciones("[data-temas]", "temas", "checkbox", C.temasDeEvento);
   opciones("[data-espacios]", "espacio", "radio", C.espacios);
+  opciones("[data-pagos]", "pago", "radio", C.pagos);
+  // Campos que aparecen según lo elegido
+  const condicionales = () => {
+    $("[data-programar]", caja).hidden = valor("cuando") !== "Programar hora";
+    $("[data-vuelto]", caja).hidden = !/^Efectivo/.test(valor("pago"));
+  };
 
   $$("[data-contador]", caja).forEach((c) => {
     const k = c.dataset.contador, min = k === "adultos" ? 1 : 0, o = $("output", c), [menos, mas] = $$("button", c);
@@ -146,9 +153,17 @@
       mesa: [],
       evento: [["tipo", valor("tipo") ? "" : "Elige el tipo de evento."], ["invitados", +valor("invitados") > 0 ? "" : "Indica un número aproximado."]],
       disponibilidad: [["espacio", valor("espacio") ? "" : "Elige una opción."], ["invitados", +valor("invitados") > 0 ? "" : "Indica un número aproximado."]],
-      general: [["duda", valor("duda").length > 3 ? "" : "Escribe tu consulta."]]
+      general: [["duda", valor("duda").length > 3 ? "" : "Escribe tu consulta."]],
+      delivery: [
+        ["direccion", valor("direccion").length > 4 ? "" : "Escribe la dirección de entrega."],
+        ["horaEntrega", valor("cuando") === "Programar hora" && !valor("horaEntrega") ? "Indica la hora de entrega." : ""],
+        ["pago", valor("pago") ? "" : "Elige cómo vas a pagar."]
+      ]
     })[S.motivo],
-    envio: () => [["nombre", valor("nombre").length > 1 ? "" : "Escribe tu nombre para saber a quién responder."]]
+    envio: () => [
+      ["pedido", S.motivo === "delivery" && !(A.pedido?.().lineas.length) ? "Tu pedido está vacío. Elige tus platos en la carta." : ""],
+      ["nombre", valor("nombre").length > 1 ? "" : "Escribe tu nombre para saber a quién responder."]
+    ]
   };
   const valido = (paso) => (reglas[paso]?.() || []).every(([, t]) => !t);
   function revisar(paso) {
@@ -166,7 +181,16 @@
   const plural = (n, u, v) => `${n} ${n === 1 ? u : v}`;
   function filas() {
     const f = [], pon = (k, v, paso) => { if (v) f.push({ k, v, paso }); };
-    const m = S.motivo, conFecha = m !== "general";
+    const m = S.motivo, conFecha = !sinFecha(m), ped = A.pedido?.() || { lineas: [], totalTexto: "" };
+    if (m === "delivery") {
+      pon("Pedido", ped.lineas.length ? ped.lineas.join("\n") : "Aún no elegiste platos", "carta");
+      pon("Total referencial", ped.totalTexto, "");
+      pon("Dirección", valor("direccion"), "detalles");
+      pon("Referencia", valor("referencia"), "detalles");
+      pon("Entrega", valor("cuando") === "Programar hora" && valor("horaEntrega") ? `A las ${reloj(valor("horaEntrega"))}` : "Lo antes posible", "detalles");
+      pon("Pago", valor("pago"), "detalles");
+      if (/^Efectivo/.test(valor("pago"))) pon("Pago con", valor("vuelto"), "detalles");
+    }
     if (m === "evento") pon("Tipo de evento", valor("tipo"), "detalles");
     if (m === "disponibilidad") pon("Para", valor("espacio"), "detalles");
     if (conFecha) {
@@ -181,7 +205,8 @@
     if (m === "mesa") {
       pon("Personas", S.ninos ? `${S.adultos + S.ninos} (${plural(S.adultos, "adulto", "adultos")} y ${plural(S.ninos, "niño", "niños")})` : plural(S.adultos, "adulto", "adultos"), "detalles");
       pon("Ocasión", valor("ocasion"), "detalles");
-      pon("Platos de interés", (A.platosElegidos?.() || []).join(", "), "carta");
+      pon("Platos de interés", ped.lineas.join("\n"), "carta");
+      if (ped.lineas.length) pon("Total referencial", ped.totalTexto, "");
     }
     if (m === "evento" || m === "disponibilidad") pon(m === "evento" ? "Invitados" : "Personas", +valor("invitados") > 0 && `${+valor("invitados")} aprox.`, "detalles");
     if (m === "evento") pon("Quiero saber sobre", $$("[name=temas]:checked", form).map((i) => i.value).join(", "), "detalles");
@@ -189,7 +214,7 @@
     else pon("Comentarios", valor("comentarios"), "detalles");
     return f;
   }
-  const mensaje = () => [A.mensajes[S.motivo], "", `*Nombre:* ${valor("nombre")}`, ...filas().map(({ k, v }) => `*${k}:* ${v}`)].join("\n");
+  const mensaje = () => [A.mensajes[S.motivo], "", `*Nombre:* ${valor("nombre")}`, ...filas().map(({ k, v }) => (v.includes("\n") ? `*${k}:*\n${v}` : `*${k}:* ${v}`))].join("\n");
 
   function pintarResumen() {
     $("[data-resumen]", caja).replaceChildren(...filas().map(({ k, v, paso }) => {
@@ -200,14 +225,16 @@
         if (paso !== "carta") return ir(paso);
         cerrar().then(() => $("#carta").scrollIntoView());
       });
-      d.append(dt, dd, b);
+      if (paso === "carta") b.textContent = "Cambiar";
+      d.append(dt, dd); if (paso) d.append(b);
       return d;
     }));
     enviar.href = A.enlaceWhatsApp(mensaje());
   }
   function pintarAvance() {
     const p = [];
-    if (S.motivo && S.motivo !== "general") {
+    if (S.motivo === "delivery") { const t = A.pedido?.().totalTexto; if (t) p.push(`Pedido: ${t}`); }
+    else if (S.motivo && S.motivo !== "general") {
       if (S.fecha) p.push(corto(S.fecha));
       if (valor("hora")) p.push(reloj(valor("hora")));
       if (S.motivo === "mesa") { if (S.paso !== "fecha") p.push(plural(S.adultos + S.ninos, "persona", "personas")); }
@@ -251,6 +278,7 @@
     seguir.textContent = orden[n + 1] === "envio" ? "Revisar consulta" : "Continuar";
     $("[data-pie]", caja).hidden = paso === "motivo";
     if (paso === "envio") pintarResumen();
+    condicionales();
     pintarAvance();
     cuerpo.scrollTop = 0;
     if (!primera) titulo.focus({ preventScroll: true });
@@ -263,6 +291,7 @@
   form.addEventListener("input", (e) => {
     const p = e.target.name && $(`[data-error="${e.target.name}"]`, caja);
     if (p && !p.hidden) error(e.target.name, "");
+    condicionales();
     if (S.paso === "envio") enviar.href = A.enlaceWhatsApp(mensaje());
     pintarAvance();
   });
@@ -291,7 +320,7 @@
     $$("[data-contador]", caja).forEach((c) => c.pintar());
     document.body.style.overflow = "hidden";
     caja.showModal();
-    ir(!S.motivo ? "motivo" : S.motivo === "general" || (d.saltarFecha && valido("fecha")) ? "detalles" : "fecha", true);
+    ir(!S.motivo ? "motivo" : sinFecha(S.motivo) || (d.saltarFecha && valido("fecha")) ? "detalles" : "fecha", true);
     titulo.focus({ preventScroll: true });
     if (!quieto) {
       caja.animate({ transform: ["translateX(100%)", "none"] }, { duration: 620, easing: "cubic-bezier(.16,1,.3,1)" });

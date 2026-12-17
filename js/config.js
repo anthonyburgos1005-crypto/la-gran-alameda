@@ -17,6 +17,7 @@ window.ALAMEDA = {
     mesa: "Hola, quisiera información sobre las reservas en La Gran Alameda.",
     evento: "Hola, quisiera información sobre el salón de eventos de La Gran Alameda. Me gustaría conocer la disponibilidad y las opciones para una celebración.",
     disponibilidad: "Hola, quisiera consultar la disponibilidad en La Gran Alameda.",
+    delivery: "Hola, quisiera hacer un pedido por delivery a La Gran Alameda.",
     general: "Hola, quisiera información general sobre La Gran Alameda."
   },
 
@@ -25,7 +26,8 @@ window.ALAMEDA = {
     mesesMaximo: 18, // hasta cuántos meses adelante se puede elegir fecha
     ocasiones: ["Cumpleaños", "Aniversario", "Reunión familiar", "Reunión de trabajo", "Otra ocasión"],
     tiposDeEvento: ["Boda", "Cumpleaños", "Aniversario", "Celebración familiar", "Evento institucional", "Reunión privada", "Otro"],
-    temasDeEvento: ["Precios", "Visita al salón", "Comida para los invitados", "Decoración y montaje", "Sonido y pantalla"],
+    temasDeEvento: ["Banquetes", "Bocaditos", "Barra de tragos", "Sonido profesional", "Luces DJ", "Pantallas LED", "Mobiliario y arreglos florales", "Precios", "Visita al salón"],
+    pagos: ["Efectivo (soles)", "Yape", "Plin"],
     espacios: ["Mesa en el restaurante", "Salón de eventos"]
   }
 };

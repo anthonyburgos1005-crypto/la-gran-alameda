@@ -7,6 +7,7 @@ CAMBIAR DATOS
 - WhatsApp, teléfono, redes sociales y mensajes: js/config.js
 - Opciones de la consulta previa a WhatsApp (tipos de evento, ocasiones, temas): js/config.js
 - Platos, descripciones, precios y fotos de la carta: js/carta.js
+- Carta en PDF para descargar: carta-la-gran-alameda.pdf
   (para mostrar un precio, escribe por ejemplo  precio: "S/ 00.00")
 - Dirección y mapa: sección "UBICACIÓN" de index.html
 
