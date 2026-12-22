@@ -45,3 +45,5 @@ Reemplázalas por fotos reales usando el mismo nombre de archivo.
 - privada: https://unsplash.com/photos/fb0_wj2MZk4
 - servicio: https://unsplash.com/photos/6--NJ8urodw
 - pollo2: https://unsplash.com/photos/e_A-SFvqV08
+- alitas-acevichadas: https://unsplash.com/photos/v5yVy3IhSRU
+- tallarin-pesto: https://unsplash.com/photos/_8So4AxGaRc

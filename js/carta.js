@@ -60,6 +60,7 @@ window.CARTA = {
     { cat: "pastas", nombre: "Tallarín a lo Alfredo con pechuga a la plancha", precio: 32, texto: "Spaghetti en salsa bechamel con jamón, con su filete de pechuga de pollo." },
     { cat: "pastas", nombre: "Tallarín a la huancaína con bistec", precio: 35, texto: "Spaghetti en salsa huancaína con su filete de bistec." },
     { cat: "pastas", nombre: "Tallarín a la huancaína con lomo saltado", precio: 35, texto: "Spaghetti en salsa huancaína acompañado de lomo saltado." },
+    { cat: "pastas", nombre: "Tallarín al pesto con bistec a la plancha", precio: 35, texto: "Spaghetti en salsa al pesto con su filete de bistec a la plancha.", foto: "img/tallarin-pesto-800.webp" },
 
     { cat: "salchipapas", nombre: "Salchipapa tradicional", precio: 15, texto: "Papas fritas y salchicha." },
     { cat: "salchipapas", nombre: "Salchipapa especial", precio: 20, texto: "Papas fritas, salchicha, salchicha ahumada y huevo frito." },
@@ -67,6 +68,7 @@ window.CARTA = {
     { cat: "salchipapas", nombre: "Salchibroaster", precio: 28, texto: "Papas fritas, salchicha y pollo broaster." },
     { cat: "salchipapas", nombre: "Choripapa", precio: 15, texto: "Papas fritas y chorizo." },
     { cat: "salchipapas", nombre: "Alitas BBQ", precio: 28, texto: "Bañadas en nuestra salsa especial.", foto: "img/ppollo-800.webp", elige: { cuantas: 1, de: ["Clásicas", "Picantes"], rotulo: "Elige el sabor" } },
+    { cat: "salchipapas", nombre: "Alitas acevichadas", precio: 28, texto: "Bañadas en salsa acevichada.", foto: "img/alitas-acevichadas-800.webp" },
 
     { cat: "guarniciones", nombre: "Porción de chorizo", precio: 10, texto: "" },
     { cat: "guarniciones", nombre: "Porción de papas doradas", precio: 6, texto: "" },
